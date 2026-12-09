@@ -10,7 +10,7 @@
 
 **[⬇ Скачать Parela для Windows](https://github.com/davlatcore/parela-releases/releases/latest/download/Parela-setup.exe)** — всегда последняя версия.
 
-Нужна Windows 10 или 11 (64-бит) и интернет при первом входе.
+Нужна Windows 10 или 11 (64-бит) и интернет при первом входе. Устанавливая Parela, вы принимаете [лицензионное соглашение](https://parela.vercel.app/ru/license/).
 
 ## Установка
 
@@ -54,7 +54,7 @@ Parela обновляется сама: когда выходит новая в�
 
 **[⬇ Parela'ni Windows uchun yuklab olish](https://github.com/davlatcore/parela-releases/releases/latest/download/Parela-setup.exe)** — har doim eng so'nggi versiya.
 
-Windows 10 yoki 11 (64-bit) va birinchi kirishda internet kerak.
+Windows 10 yoki 11 (64-bit) va birinchi kirishda internet kerak. Parela'ni o'rnatish orqali siz [litsenziya shartnomasini](https://parela.vercel.app/uz/license/) qabul qilasiz.
 
 ## O'rnatish
 
