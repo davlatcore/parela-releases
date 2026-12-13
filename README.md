@@ -2,7 +2,7 @@
 
 **Parela** — программа для Windows, в которой составляют недельное учебное расписание вуза или колледжа: сетка дни × пары × группы, проверка стыков преподавателей, аудиторий и групп, потоки, нагрузка, выгрузка в Excel.
 
-🌐 Сайт: **https://parela.vercel.app** · 📖 Инструкция: **https://parela.vercel.app/ru/guide/** · ✉️ Автор: **[@davlat_core](https://t.me/davlat_core)** в Telegram
+🌐 Сайт: **https://parela.uz** · 📖 Инструкция: **https://parela.uz/ru/guide/** · ✉️ Автор: **[@davlat_core](https://t.me/davlat_core)** в Telegram
 
 > 🇺🇿 O'zbekcha — [pastda](#parela--ozbekcha)
 
@@ -10,7 +10,7 @@
 
 **[⬇ Скачать Parela для Windows](https://github.com/davlatcore/parela-releases/releases/latest/download/Parela-setup.exe)** — всегда последняя версия.
 
-Нужна Windows 10 или 11 (64-бит) и интернет при первом входе. Устанавливая Parela, вы принимаете [лицензионное соглашение](https://parela.vercel.app/ru/license/).
+Нужна Windows 10 или 11 (64-бит) и интернет при первом входе. Устанавливая Parela, вы принимаете [лицензионное соглашение](https://parela.uz/ru/license/).
 
 ## Установка
 
@@ -27,7 +27,7 @@
 5. Один аккаунт организации можно использовать на **3 компьютерах**: на другом компьютере просто войдите с той же почтой и паролем.
 6. Без интернета программа работает **7 дней** с последней проверки, потом нужно один раз подключиться.
 
-Как пользоваться программой — в [инструкции на сайте](https://parela.vercel.app/ru/guide/).
+Как пользоваться программой — в [инструкции на сайте](https://parela.uz/ru/guide/).
 
 ## Обновления
 
@@ -48,13 +48,13 @@ Parela обновляется сама: когда выходит новая в�
 
 **Parela** — oliy o'quv yurti yoki kollej uchun haftalik dars jadvalini tuzish dasturi (Windows): kunlar × juftliklar × guruhlar jadvali, o'qituvchi, auditoriya va guruhlar to'qnashuvini tekshirish, potoklar, yuklama, Excel'ga eksport.
 
-🌐 Sayt: **https://parela.vercel.app/uz/** · 📖 Qo'llanma: **https://parela.vercel.app/uz/guide/** · ✉️ Muallif: **[@davlat_core](https://t.me/davlat_core)** (Telegram)
+🌐 Sayt: **https://parela.uz/uz/** · 📖 Qo'llanma: **https://parela.uz/uz/guide/** · ✉️ Muallif: **[@davlat_core](https://t.me/davlat_core)** (Telegram)
 
 ## Yuklab olish
 
 **[⬇ Parela'ni Windows uchun yuklab olish](https://github.com/davlatcore/parela-releases/releases/latest/download/Parela-setup.exe)** — har doim eng so'nggi versiya.
 
-Windows 10 yoki 11 (64-bit) va birinchi kirishda internet kerak. Parela'ni o'rnatish orqali siz [litsenziya shartnomasini](https://parela.vercel.app/uz/license/) qabul qilasiz.
+Windows 10 yoki 11 (64-bit) va birinchi kirishda internet kerak. Parela'ni o'rnatish orqali siz [litsenziya shartnomasini](https://parela.uz/uz/license/) qabul qilasiz.
 
 ## O'rnatish
 
